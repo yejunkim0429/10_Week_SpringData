@@ -3,7 +3,7 @@
 ① 프로젝트 소개
 
 프로젝트 주제 및 주요 기능 - 영화 관리 프로그램이다. 기존 등록, 조회, 수정, 삭제 기능에 검색과 정렬을 추가했다. 수정은 dirty checking으로 바꿨다. 생성 시간과 수정 시간도 자동으로 기록하게 했다.
-GitHub Repository URL - https://github.com/yejunkim0429/10_Week_SpringData.git
+GitHub Repository URL - https://github.com/2026-2-WebService/assign10-c01-22400132
 Render Deployment URL - https://one0-week-springdata.onrender.com/api/movies
 ② 주요 구현 내용 및 결과
 
